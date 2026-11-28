@@ -32,14 +32,14 @@
 
 = Research Interests
 
-Labour Economics; Economics of Education.
+Labour Economics; Economics of Education
 
 = Education
 
 #entry(
   [University College London], [2026 - 2033 (expected)],
   [MPhil/PhD in Economics (part-time)],
-  note: [Supervisor: Pedro Carneiro.],
+  note: [Supervisor: Pedro Carneiro],
   location: [London],
 )
 
@@ -89,7 +89,7 @@ Labour Economics; Economics of Education.
 
 #entry(
   [UBEL DTP PhD Studentship], [2024 - 2032],
-  [ESRC-funded doctoral studentship.],
+  [ESRC-funded doctoral studentship],
 )
 
 #entry(
@@ -103,11 +103,11 @@ Labour Economics; Economics of Education.
   columns: (38mm, 1fr),
   column-gutter: 5mm,
   row-gutter: 7pt,
-  [*Software*], [R, Python, SQL, Julia, Git, Bash.],
-  [*Data engineering*], [Data pipelines and administrative databases (Databricks, PySpark, SQL).],
-  [*Record linkage*], [Probabilistic linkage of administrative records (Splink, Python).],
-  [*Languages*], [Polish (fluent).],
-  [*Citizenship*], [Polish.],
+  [*Software*], [R, Python, SQL, Julia, Git, Bash],
+  [*Data engineering*], [Data pipelines and administrative databases (Databricks, PySpark, SQL)],
+  [*Record linkage*], [Probabilistic linkage of administrative records (Splink, Python)],
+  [*Languages*], [Polish (native), English (fluent)],
+  [*Citizenship*], [Polish],
 )
 
 #v(12pt)

@@ -12,6 +12,6 @@ DfE I work on school teacher analysis and data engineering.
 
 [<i class="bi bi-github"></i> GitHub](https://github.com/wklimowicz){target="_blank"}
 [<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/wojciech-klimowicz-6a0b78168){target="_blank"}
-<!-- [<i class="bi bi-envelope"></i> Email](https://github.com/wklimowicz) -->
+[Email](mailto:wojciech.klimowicz.24@ucl.ac.uk)
 
 :::
