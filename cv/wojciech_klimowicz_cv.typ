@@ -40,7 +40,7 @@
   #v(1pt)
   #grid(
     columns: (1fr, auto), column-gutter: 14pt, align: (left, right),
-    [MPhil/PhD in Economics (part-time)], [2026--2033 (expected)],
+    [MPhil/PhD in Economics (part-time)], [2026--2032 (expected)],
   )
   #block(above: 2pt, below: 0pt)[_Supervisor: Pedro Carneiro_]
   #v(5pt)
