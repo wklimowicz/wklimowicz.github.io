@@ -1,4 +1,4 @@
-#set document(title: "Wojciech Klimowicz | Academic CV", author: "Wojciech Klimowicz")
+#set document(title: "Wojciech Klimowicz | CV", author: "Wojciech Klimowicz")
 #set page(paper: "a4", margin: (x: 22mm, y: 20mm), numbering: none)
 #set text(font: "Libertinus Serif", size: 11pt, fill: black)
 #set par(leading: 0.55em, spacing: 4pt)
@@ -30,57 +30,66 @@
 ]
 #v(4pt)
 
-= Research Interests
-
-Labour Economics; Economics of Education
-
 = Education
 
-#entry(
-  [University College London], [2026 - 2033 (expected)],
-  [MPhil/PhD in Economics (part-time)],
-  note: [Supervisor: Pedro Carneiro],
-  location: [London],
-)
+#block(below: 13pt, breakable: false)[
+  #grid(
+    columns: (1fr, auto), column-gutter: 14pt, align: (left, right),
+    [*University College London*], [London],
+  )
+  #v(1pt)
+  #grid(
+    columns: (1fr, auto), column-gutter: 14pt, align: (left, right),
+    [MPhil/PhD in Economics (part-time)], [2026--2033 (expected)],
+  )
+  #block(above: 2pt, below: 0pt)[_Supervisor: Pedro Carneiro_]
+  #v(5pt)
+  #grid(
+    columns: (1fr, auto), column-gutter: 14pt, align: (left, right),
+    [MRes in Economics], [2024--2026],
+  )
+]
 
 #entry(
-  [University College London], [2024 - 2026],
-  [MRes in Economics],
-  location: [London],
-)
-
-#entry(
-  [Birkbeck, University of London], [2022 - 2024],
+  [Birkbeck, University of London], [2022--2024],
   [MSc in Economics],
   location: [London],
 )
 
 #entry(
-  [University of Surrey], [2015 - 2019],
+  [University of Surrey], [2015--2019],
   [BSc in Economics],
   location: [Guildford],
 )
+
+= Research Interests
+
+Labour Economics; Economics of Education
+
+= Work in Progress
+
+Teacher Pay and Retention (with Pedro Gomes)
 
 = Professional Experience
 
 #block(below: 13pt, breakable: false)[
   #grid(
-    columns: (1fr, auto), column-gutter: 10pt, align: (left, right),
+    columns: (1fr, auto), column-gutter: 14pt, align: (left, right),
     [*Department for Education*],
     [London],
   )
-  #v(3pt)
+  #v(1pt)
   #grid(
     columns: (1fr, auto), column-gutter: 14pt, row-gutter: 5pt, align: (left, right),
-    [Data Engineer (part-time)], [September 2024 - Present],
-    [Economic Adviser], [November 2022 - August 2024],
-    [Senior Assistant Economist], [May 2021 - October 2022],
-    [Assistant Economist], [August 2020 - May 2021],
+    [Data Engineer (part-time)], [September 2024 -- Present],
+    [Economic Adviser], [November 2022 -- August 2024],
+    [Senior Assistant Economist], [May 2021 -- October 2022],
+    [Assistant Economist], [August 2020 -- May 2021],
   )
 ]
 
 #entry(
-  [HM Revenue & Customs], [July 2019 - August 2020],
+  [HM Revenue & Customs], [July 2019 -- August 2020],
   [Fast Stream Economist],
   location: [London],
 )
@@ -88,8 +97,8 @@ Labour Economics; Economics of Education
 = Honours, Awards and Scholarships
 
 #entry(
-  [UBEL DTP PhD Studentship], [2024 - 2032],
-  [ESRC-funded doctoral studentship],
+  [ESRC PhD Studentship], [2024--2032],
+  [UBEL Doctoral Training Partnership],
 )
 
 #entry(
@@ -104,11 +113,10 @@ Labour Economics; Economics of Education
   column-gutter: 5mm,
   row-gutter: 7pt,
   [*Software*], [R, Python, SQL, Julia, Git, Bash],
-  [*Data engineering*], [Data pipelines and administrative databases (Databricks, PySpark, SQL)],
-  [*Record linkage*], [Probabilistic linkage of administrative records (Splink, Python)],
+  [*Data Engineering*], [Data pipelines (Databricks, PySpark) and record linkage (Splink)],
   [*Languages*], [Polish (native), English (fluent)],
   [*Citizenship*], [Polish],
 )
 
 #v(12pt)
-#text(size: 9pt, fill: rgb("666666"))[Updated: November 2026]
+#text(size: 9pt, fill: rgb("666666"))[Updated: December 2026]
